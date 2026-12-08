@@ -24,8 +24,6 @@ Vim da engenharia industrial (usinagem CNC, desenho técnico, controle de qualid
 
 ## O que eu construí
 
-> [!NOTE]
-> Três dos quatro projetos abaixo têm código fechado: há sócios envolvidos, cliente em operação e código de empresa. Em entrevista eu percorro arquitetura, decisões, trade-offs e limitações de cada um.
 
 ### Hi Scoot
 
