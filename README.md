@@ -25,7 +25,7 @@ Vim da engenharia industrial (usinagem CNC, desenho técnico, controle de qualid
 ## O que eu construí
 
 
-### Hi Scoot
+### HiScoot
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
